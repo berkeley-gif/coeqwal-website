@@ -77,10 +77,6 @@
         "sv_csv": {
           "key": "scenario/s0022/csv/s0022_coeqwal_sv_input.csv",
           "filename": "s0022_coeqwal_sv_input.csv"
-        },
-        "monthly_time_series_csv": {
-          "key": "scenario/s0022/csv/s0022_monthly_time_series.csv",
-          "filename": "s0022_monthly_time_series.csv"
         }
       }
     },
@@ -224,10 +220,6 @@
         "sv_csv": {
           "key": "scenario/s0029/csv/s0029_coeqwal_sv_input.csv",
           "filename": "s0029_coeqwal_sv_input.csv"
-        },
-        "monthly_time_series_csv": {
-          "key": "scenario/s0029/csv/s0029_monthly_time_series.csv",
-          "filename": "s0029_monthly_time_series.csv"
         }
       }
     },
@@ -350,10 +342,6 @@
         "sv_csv": {
           "key": "scenario/s0036/csv/s0036_coeqwal_sv_input.csv",
           "filename": "s0036_coeqwal_sv_input.csv"
-        },
-        "monthly_time_series_csv": {
-          "key": "scenario/s0036/csv/s0036_monthly_time_series.csv",
-          "filename": "s0036_monthly_time_series.csv"
         }
       }
     },
@@ -875,10 +863,6 @@
         "sv_csv": {
           "key": "scenario/s0070/csv/s0070_coeqwal_sv_input.csv",
           "filename": "s0070_coeqwal_sv_input.csv"
-        },
-        "monthly_time_series_csv": {
-          "key": "scenario/s0070/csv/s0070_monthly_time_series.csv",
-          "filename": "s0070_monthly_time_series.csv"
         }
       }
     },
@@ -1001,10 +985,6 @@
         "sv_csv": {
           "key": "scenario/s0076/csv/s0076_coeqwal_sv_input.csv",
           "filename": "s0076_coeqwal_sv_input.csv"
-        },
-        "monthly_time_series_csv": {
-          "key": "scenario/s0076/csv/s0076_monthly_time_series.csv",
-          "filename": "s0076_monthly_time_series.csv"
         }
       }
     },
@@ -1274,10 +1254,6 @@
         "sv_csv": {
           "key": "scenario/s0090/csv/s0090_coeqwal_sv_input.csv",
           "filename": "s0090_coeqwal_sv_input.csv"
-        },
-        "monthly_time_series_csv": {
-          "key": "scenario/s0090/csv/s0090_monthly_time_series.csv",
-          "filename": "s0090_monthly_time_series.csv"
         }
       }
     },
@@ -1400,10 +1376,6 @@
         "sv_csv": {
           "key": "scenario/s0096/csv/s0096_coeqwal_sv_input.csv",
           "filename": "s0096_coeqwal_sv_input.csv"
-        },
-        "monthly_time_series_csv": {
-          "key": "scenario/s0096/csv/s0096_monthly_time_series.csv",
-          "filename": "s0096_monthly_time_series.csv"
         }
       }
     },
